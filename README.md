@@ -37,7 +37,7 @@ An AI-powered resume analysis tool that helps job seekers optimize their resumes
 
 1. Clone the repository:
    ```sh
-   git clone <repository-url>
+   git clone https://github.com/harshu07-collab/ai-resume-analyzing-companion.git
    cd ai-resume-analyzing-companion
    ```
 
