@@ -12,15 +12,12 @@ const Footer = () => {
             { name: "Job Matching", path: "/jobs" },
         ],
         company: [
-            { name: "About Us", path: "/about" },
             { name: "Blog", path: "/blog" },
-            { name: "Careers", path: "/careers" },
             { name: "Contact", path: "/contact" },
         ],
         legal: [
-            { name: "Privacy Policy", path: "/privacy" },
-            { name: "Terms of Service", path: "/terms" },
-            { name: "Cookie Policy", path: "/cookies" },
+            { name: "Privacy Policy", path: "#" },
+            { name: "Terms of Service", path: "#" },
         ],
     };
 

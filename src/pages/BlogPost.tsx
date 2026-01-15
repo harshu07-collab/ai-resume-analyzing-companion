@@ -58,7 +58,94 @@ const posts = [
         readTime: "7 min read",
         category: "Career Advice",
     },
-    // Add more posts if needed...
+    {
+        id: 3,
+        slug: "salary-negotiation-guide",
+        title: "The Ultimate Guide to Salary Negotiation",
+        content: `
+      <p>Negotiating your salary is one of the most important conversations you'll have in your career. Many people leave money on the table simply because they're afraid to ask.</p>
+      
+      <h3>Preparation is Key</h3>
+      <p>Before you enter the negotiation, research the market rate for your role, location, and experience level. Use tools like Glassdoor, Payscale, and LinkedIn Salary.</p>
+      
+      <h3>Know Your Value</h3>
+      <p>Be ready to articulate the value you bring to the company. Highlight your achievements, unique skills, and the positive impact you've had in previous roles.</p>
+      
+      <h3>The Art of the Ask</h3>
+      <p>When you receive an offer, express your enthusiasm for the role first. Then, calmly present your counter-offer based on your research and value proposition.</p>
+    `,
+        image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=600&fit=crop",
+        author: "Emily Watson",
+        date: "Jan 5, 2024",
+        readTime: "8 min read",
+        category: "Salary Tips",
+    },
+    {
+        id: 4,
+        slug: "remote-work-interview-tips",
+        title: "Ace Your Remote Job Interview: 15 Pro Tips",
+        content: `
+      <p>Remote interviews have become the norm, but they require a different set of skills than in-person meetings. Here's how to ensure you're ready for your virtual close-up.</p>
+      
+      <h3>Test Your Tech</h3>
+      <p>Ensure your internet connection, camera, and microphone are working perfectly well before the interview starts.</p>
+      
+      <h3>Optimize Your Environment</h3>
+      <p>Find a quiet, well-lit space with a professional background. Lighting should be in front of you, not behind.</p>
+      
+      <h3>Engage Through the Screen</h3>
+      <p>Look directly at the camera to maintain "eye contact" and use slightly more animated gestures to convey energy and interest.</p>
+    `,
+        image: "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?w=1200&h=600&fit=crop",
+        author: "David Park",
+        date: "Jan 3, 2024",
+        readTime: "6 min read",
+        category: "Interview Prep",
+    },
+    {
+        id: 5,
+        slug: "career-change-guide",
+        title: "How to Successfully Change Careers in Your 30s",
+        content: `
+      <p>Changing careers in your 30s can feel daunting, but it's actually an excellent time to make a move. You have a solid foundation of transferable skills and a better understanding of what you truly want.</p>
+      
+      <h3>Identify Transferable Skills</h3>
+      <p>Focus on skills that are valuable across industries, such as project management, leadership, communication, and problem-solving.</p>
+      
+      <h3>Fill the Gaps</h3>
+      <p>Identify the specific skills or certifications needed for your new field and create a plan to acquire them through courses or side projects.</p>
+      
+      <h3>Network Strategically</h3>
+      <p>Connect with people in your target industry to learn about the reality of the work and discover unadvertised opportunities.</p>
+    `,
+        image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&h=600&fit=crop",
+        author: "Lisa Thompson",
+        date: "Jan 1, 2024",
+        readTime: "10 min read",
+        category: "Career Change",
+    },
+    {
+        id: 6,
+        slug: "linkedin-profile-optimization",
+        title: "Optimize Your LinkedIn Profile for Recruiters",
+        content: `
+      <p>Your LinkedIn profile is often the first place a recruiter looks. Making a strong first impression is critical to your job search success.</p>
+      
+      <h3>Write a Compelling Headline</h3>
+      <p>Go beyond just your current job title. Include keywords related to your expertise and the value you provide.</p>
+      
+      <h3>Use a Professional Photo</h3>
+      <p>A high-quality, professional-looking headshot can significantly increase your profile views and connection requests.</p>
+      
+      <h3>Craft an Engaging Summary</h3>
+      <p>Tell your professional story, highlight your biggest achievements, and mention what you're looking for next.</p>
+    `,
+        image: "https://images.unsplash.com/photo-1611944212129-29977ae1398c?w=1200&h=600&fit=crop",
+        author: "James Wilson",
+        date: "Dec 28, 2023",
+        readTime: "6 min read",
+        category: "LinkedIn",
+    },
 ];
 
 const BlogPost = () => {
